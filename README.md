@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gunvanth.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?logo=googlechrome&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="https://gunvanth.duckdns.org/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?logo=googlechrome&amp;style=for-the-badge&amp;logoColor=white" /></a>
   <a href="https://gunvanth.dev/?space=wiki"><img alt="Architecture wiki" src="https://img.shields.io/badge/Architecture%20Wiki-284771?logo=gitbook&amp;style=for-the-badge&amp;logoColor=white" /></a>
   <a href="https://gunvanth.dev/Gunvanth_Madabattula_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-334B68?logo=readthedocs&amp;style=for-the-badge&amp;logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/gunvanth-m/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;style=for-the-badge&amp;logoColor=white" /></a>
