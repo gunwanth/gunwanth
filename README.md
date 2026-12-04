@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-gunvanth--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://web-portfolio-main-one.vercel.app/">
+<a href="https://gunvanth.duckdns.org/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 &nbsp;
