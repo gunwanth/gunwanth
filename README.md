@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-assets/profile-intro.gif" width="960" alt="Animated banner for Gunvanth Madabattula, Full Stack AI Engineer" />
+</p>
+
 # Gunvanth Madabattula
 
 **Full Stack AI Engineer at AAVI Labs** · Visakhapatnam, India
@@ -8,7 +12,7 @@ I build agentic retrieval-augmented generation (RAG) systems, knowledge-graph ap
 
 Open to AI engineering and full-stack roles.
 
-## Projects and artifacts
+## Projects and artifacts <img src="profile-assets/projects.gif" width="24" height="24" alt="" />
 
 | Project | What I built | Links |
 | --- | --- | --- |
@@ -33,7 +37,7 @@ Open to AI engineering and full-stack roles.
 
 </details>
 
-## Evaluations and reliability checks
+## Evaluations and reliability checks <img src="profile-assets/evals.gif" width="24" height="24" alt="" />
 
 The figures below are reported in the linked portfolio case studies. Each result applies to its corresponding test suite or example scenario.
 
@@ -46,7 +50,7 @@ The figures below are reported in the linked portfolio case studies. Each result
 | [ThinkOva](https://gunvanth.dev/?space=thinkova-edtech-platform) | Enrollment state, webhook signatures, and course access during pending payment. | **0 unpaid course accesses** in the reported checks. |
 | [AAVI Labs Platform](https://gunvanth.dev/?space=aavi-labs-service-platform) | Startup behavior with missing Firebase configuration and Lighthouse SEO. | **No unhandled startup crashes** in the missing-config checks and **98/100** Lighthouse SEO. |
 
-## Engineering knowledge base
+## Engineering knowledge base <img src="profile-assets/wiki.gif" width="24" height="24" alt="" />
 
 The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blueprints and three accepted architecture decisions. It documents the trade-offs behind rubric-gated RAG, neuro-symbolic Graph-RAG for ERP, sandboxed computer-use agents, and fault-tolerant commerce and real-time sync. The decision records cover deterministic checks, offline fallbacks, and fast-path routing with explicit token and call budgets.
 
@@ -54,7 +58,7 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 - [Semantic State Network](https://github.com/gunwanth/FuboticsAI/blob/main/SEMANTIC_STATE_NETWORK.md) · [Engineering runbook](https://github.com/gunwanth/FuboticsAI/blob/main/ENGINEERING_UPDATES_RUNBOOK.md)
 - [Agent Data Protocol reference](https://www.agentdataprotocol.com/)
 
-## Tech stack
+## Tech stack <img src="profile-assets/stack.gif" width="24" height="24" alt="" />
 
 | Area | Technologies and practices |
 | --- | --- |
@@ -66,7 +70,7 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 | **Data and ML** | PostgreSQL, MongoDB Atlas, Redis, SQLite, Supabase, MySQL, Oracle, DuckDB, Databricks, Pandas, NumPy, scikit-learn, Plotly, Power BI |
 | **Cloud and delivery** | Firebase, Azure Blob Storage, Microsoft Graph, Google Cloud, Docker, Git, GitHub Actions, CI/CD, Playwright, pytest, Postman |
 
-## Work experience
+## Work experience <img src="profile-assets/work.gif" width="24" height="24" alt="" />
 
 | Role | Work and outcomes |
 | --- | --- |
@@ -74,7 +78,7 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 | **Data Analyst Intern · Naveen PVC Bend Works & Marketing Agencies**<br>Jan – Mar 2025 | Delivered 5+ Power BI dashboards, cut reporting turnaround by 40%, and supported a production server that handled 700+ requests. |
 | **AI/ML Virtual Intern · AICTE Eduskills, Cohort 9**<br>Jul – Sep 2024 | Automated lab workflows with Python and worked with Google Cloud generative AI, compute, and storage services. |
 
-## Education, leadership, and credentials
+## Education, leadership, and credentials <img src="profile-assets/education.gif" width="24" height="24" alt="" />
 
 - **B.Tech in Computer Science and Engineering (AI & ML)** · Gayatri Vidya Parishad College of Engineering · 2022–2026 · CGPA 7.8/10.
 - **AI Club Tech Lead** · Ran two hands-on AI/ML workshops and mentored five junior students.
@@ -82,14 +86,14 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 - **Additional training** · Prompt engineering and cognitive AI, Power BI and business data analytics, Python for data science, Java programming, and enterprise virtual experience with Accenture and PwC.
 - **Juspay Hiring Challenge 2025** · Qualified for Round 1.2.
 
-## Current focus
+## Current focus <img src="profile-assets/focus.gif" width="24" height="24" alt="" />
 
 - Retrieval and response evals for agentic RAG, with separate checks for context relevance, answer quality, and tool results.
 - Graph-RAG with explicit evidence for multi-hop enterprise queries.
 - Sandboxed computer-use workflows with measurable latency, auditable actions, and approval gates.
 - Full-stack AI delivery with observable APIs, offline fallbacks, and reliable integrations.
 
-## GitHub activity
+## GitHub activity <img src="profile-assets/activity.gif" width="24" height="24" alt="" />
 
 [Repositories](https://github.com/gunwanth?tab=repositories) · [Contributions](https://github.com/gunwanth#contribution-graph)
 
