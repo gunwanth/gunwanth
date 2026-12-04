@@ -1,18 +1,28 @@
 <p align="center">
-  <img src="profile-assets/profile-intro.gif" width="960" alt="Animated banner for Gunvanth Madabattula, Full Stack AI Engineer" />
+  <img src="profile-assets/profile-intro.gif" width="960" alt="Gunvanth Madabattula, Full Stack AI Engineer at AAVI Labs" />
 </p>
 
-# Gunvanth Madabattula
+<p align="center">
+  <a href="https://gunvanth.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?logo=googlechrome&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="https://gunvanth.dev/?space=wiki"><img alt="Architecture wiki" src="https://img.shields.io/badge/Architecture%20Wiki-284771?logo=gitbook&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="https://gunvanth.dev/Gunvanth_Madabattula_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-334B68?logo=readthedocs&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/gunvanth-m/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="mailto:gunvanth752004@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?logo=gmail&amp;style=for-the-badge&amp;logoColor=white" /></a>
+</p>
+
+[Projects](#profile-projects) · [Evals](#profile-evals) · [Wiki](#profile-wiki) · [Stack](#profile-stack) · [Experience](#profile-work) · [Connect](#profile-connect)
+
+<a name="profile-about"></a>
+
+## ![About](profile-assets/about.gif)
 
 **Full Stack AI Engineer at AAVI Labs** · Visakhapatnam, India
 
 I build agentic retrieval-augmented generation (RAG) systems, knowledge-graph applications, and the full-stack products that run them. My work spans retrieval and tool orchestration, LLM evaluation, backend APIs, and production delivery. I use rubrics to score generated answers, deterministic checks to verify numbers and state changes, and human approval for sensitive writebacks.
 
-[Portfolio](https://gunvanth.dev/) · [Architecture wiki](https://gunvanth.dev/?space=wiki) · [Résumé](https://gunvanth.dev/Gunvanth_Madabattula_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/gunvanth-m/) · [Email](mailto:gunvanth752004@gmail.com)
+<a name="profile-projects"></a>
 
-Open to AI engineering and full-stack roles.
-
-## Projects and artifacts <img src="profile-assets/projects.gif" width="24" height="24" alt="" />
+## ![Projects and artifacts](profile-assets/projects.gif)
 
 | Project | What I built | Links |
 | --- | --- | --- |
@@ -37,7 +47,9 @@ Open to AI engineering and full-stack roles.
 
 </details>
 
-## Evaluations and reliability checks <img src="profile-assets/evals.gif" width="24" height="24" alt="" />
+<a name="profile-evals"></a>
+
+## ![Evaluations and reliability checks](profile-assets/evals.gif)
 
 The figures below are reported in the linked portfolio case studies. Each result applies to its corresponding test suite or example scenario.
 
@@ -50,7 +62,9 @@ The figures below are reported in the linked portfolio case studies. Each result
 | [ThinkOva](https://gunvanth.dev/?space=thinkova-edtech-platform) | Enrollment state, webhook signatures, and course access during pending payment. | **0 unpaid course accesses** in the reported checks. |
 | [AAVI Labs Platform](https://gunvanth.dev/?space=aavi-labs-service-platform) | Startup behavior with missing Firebase configuration and Lighthouse SEO. | **No unhandled startup crashes** in the missing-config checks and **98/100** Lighthouse SEO. |
 
-## Engineering knowledge base <img src="profile-assets/wiki.gif" width="24" height="24" alt="" />
+<a name="profile-wiki"></a>
+
+## ![Engineering knowledge base](profile-assets/wiki.gif)
 
 The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blueprints and three accepted architecture decisions. It documents the trade-offs behind rubric-gated RAG, neuro-symbolic Graph-RAG for ERP, sandboxed computer-use agents, and fault-tolerant commerce and real-time sync. The decision records cover deterministic checks, offline fallbacks, and fast-path routing with explicit token and call budgets.
 
@@ -58,7 +72,11 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 - [Semantic State Network](https://github.com/gunwanth/FuboticsAI/blob/main/SEMANTIC_STATE_NETWORK.md) · [Engineering runbook](https://github.com/gunwanth/FuboticsAI/blob/main/ENGINEERING_UPDATES_RUNBOOK.md)
 - [Agent Data Protocol reference](https://www.agentdataprotocol.com/)
 
-## Tech stack <img src="profile-assets/stack.gif" width="24" height="24" alt="" />
+<a name="profile-stack"></a>
+
+## ![Tech stack](profile-assets/stack.gif)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&style=flat-square&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&style=flat-square&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007F74?logo=fastapi&style=flat-square&logoColor=white) ![React](https://img.shields.io/badge/React-16758A?logo=react&style=flat-square&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-245BA7?logo=neo4j&style=flat-square&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&style=flat-square&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1468BB?logo=docker&style=flat-square&logoColor=white)
 
 | Area | Technologies and practices |
 | --- | --- |
@@ -70,7 +88,9 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 | **Data and ML** | PostgreSQL, MongoDB Atlas, Redis, SQLite, Supabase, MySQL, Oracle, DuckDB, Databricks, Pandas, NumPy, scikit-learn, Plotly, Power BI |
 | **Cloud and delivery** | Firebase, Azure Blob Storage, Microsoft Graph, Google Cloud, Docker, Git, GitHub Actions, CI/CD, Playwright, pytest, Postman |
 
-## Work experience <img src="profile-assets/work.gif" width="24" height="24" alt="" />
+<a name="profile-work"></a>
+
+## ![Work experience](profile-assets/work.gif)
 
 | Role | Work and outcomes |
 | --- | --- |
@@ -78,7 +98,9 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 | **Data Analyst Intern · Naveen PVC Bend Works & Marketing Agencies**<br>Jan – Mar 2025 | Delivered 5+ Power BI dashboards, cut reporting turnaround by 40%, and supported a production server that handled 700+ requests. |
 | **AI/ML Virtual Intern · AICTE Eduskills, Cohort 9**<br>Jul – Sep 2024 | Automated lab workflows with Python and worked with Google Cloud generative AI, compute, and storage services. |
 
-## Education, leadership, and credentials <img src="profile-assets/education.gif" width="24" height="24" alt="" />
+<a name="profile-education"></a>
+
+## ![Education, leadership, and credentials](profile-assets/education.gif)
 
 - **B.Tech in Computer Science and Engineering (AI & ML)** · Gayatri Vidya Parishad College of Engineering · 2022–2026 · CGPA 7.8/10.
 - **AI Club Tech Lead** · Ran two hands-on AI/ML workshops and mentored five junior students.
@@ -86,20 +108,29 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 - **Additional training** · Prompt engineering and cognitive AI, Power BI and business data analytics, Python for data science, Java programming, and enterprise virtual experience with Accenture and PwC.
 - **Juspay Hiring Challenge 2025** · Qualified for Round 1.2.
 
-## Current focus <img src="profile-assets/focus.gif" width="24" height="24" alt="" />
+<a name="profile-focus"></a>
+
+## ![Current focus](profile-assets/focus.gif)
 
 - Retrieval and response evals for agentic RAG, with separate checks for context relevance, answer quality, and tool results.
 - Graph-RAG with explicit evidence for multi-hop enterprise queries.
 - Sandboxed computer-use workflows with measurable latency, auditable actions, and approval gates.
 - Full-stack AI delivery with observable APIs, offline fallbacks, and reliable integrations.
 
-## GitHub activity <img src="profile-assets/activity.gif" width="24" height="24" alt="" />
+<a name="profile-activity"></a>
+
+## ![GitHub activity](profile-assets/activity.gif)
 
 [Repositories](https://github.com/gunwanth?tab=repositories) · [Contributions](https://github.com/gunwanth#contribution-graph)
 
-<details>
-<summary>Contribution activity graph</summary>
+<a href="https://github.com/gunwanth#contribution-graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&amp;bg_color=0a1224&amp;color=a9bfdc&amp;line=76c8ff&amp;point=78ecdf&amp;area=true&amp;area_color=22588a&amp;hide_border=true" width="960" alt="GitHub contribution activity for gunwanth" />
+</a>
 
-![GitHub contribution activity for gunwanth](https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&theme=tokyo-night&hide_border=true)
+<a name="profile-connect"></a>
 
-</details>
+## ![Connect](profile-assets/connect.gif)
+
+Open to AI engineering and full-stack roles. [Email](mailto:gunvanth752004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gunvanth-m/) · [Portfolio](https://gunvanth.dev/)
+
+<img src="profile-assets/profile-footer.gif" width="960" alt="" />
