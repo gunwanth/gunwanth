@@ -1,350 +1,101 @@
-<div align="center">
+Gunvanth Madabattula
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020510,50:0f1e3d,100:2563eb&text=Gunvanth&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20Systems%20Builder%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=60&descSize=18"/>
+**Full Stack AI Engineer at AAVI Labs** · Visakhapatnam, India
 
-</div>
+I build agentic retrieval-augmented generation (RAG) systems, knowledge-graph applications, and the full-stack products that run them. My work spans retrieval and tool orchestration, LLM evaluation, backend APIs, and production delivery. I use rubrics to score generated answers, deterministic checks to verify numbers and state changes, and human approval for sensitive writebacks.
 
-<div align="center">
+[Portfolio](https://gunvanth.dev/) · [Architecture wiki](https://gunvanth.dev/?space=wiki) · [Résumé](https://gunvanth.dev/Gunvanth_Madabattula_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/gunvanth-m/) · [Email](mailto:gunvanth752004@gmail.com)
 
-<a href="mailto:gunvanth752004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-gunvanth752004-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/gunvanth-m">
-  <img src="https://img.shields.io/badge/LinkedIn-gunvanth--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://web-portfolio-main-one.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=gunwanth&label=Profile%20Views&color=2563EB&style=for-the-badge"/>
+Open to AI engineering and full-stack roles.
 
-<br/><br/>
+## Projects and artifacts
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Agentic+Systems+Builder;LLM+%2B+RAG+%2B+Multi-Agent+Architectures;Full+Stack+Developer+%7C+MCP+Integrations;Building+Intelligent+Systems+%E2%80%94+One+Project+at+a+Time"/>
-
-</div>
-
----
-
-## `> whoami`
-
-```yaml
-name        : Gunvanth
-degree      : B.Tech — Computer Science Engineering (AIML)
-focus       : [ Agentic AI, LLM Systems, Full Stack Development ]
-status      : Open to opportunities
-location    : India
-email       : gunvanth752004@gmail.com
-linkedin    : linkedin.com/in/gunvanth-m
-portfolio   : web-portfolio-main-one.vercel.app
-```
-
-> Passionate about building **real-world AI systems** involving **LLMs**, **intelligent automation**, **agent orchestration**, **rule engines**, **ML pipelines**, and **scalable full-stack architectures**.
-
----
-
-## `> cat current_focus.txt`
-
-<div align="center">
-
-| 🤖 Agentic AI Systems | 🧠 LLM Integrations & RAG | 🔄 Multi-Agent Orchestration |
-|:---:|:---:|:---:|
-| **⚡ MCP Integrations** | **📊 ML Data Interpretation** | **🏗 Scalable System Design** |
-| **🎨 Premium UI/UX** | **🤝 Agent Communication** | **🔬 Autonomous Workflows** |
-
-</div>
-
----
-
-## `> ls tech-stack/`
-
-### 🗣 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-
-### 🤖 AI / ML / LLM
-![LLMs](https://img.shields.io/badge/LLMs-0A66C2?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-2563EB?style=flat-square)
-![Multi-Agent](https://img.shields.io/badge/Multi--Agent%20Systems-1E40AF?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP%20Integrations-0F172A?style=flat-square)
-![ADP](https://img.shields.io/badge/ADP%20Protocol-2563EB?style=flat-square)
-![Agentic](https://img.shields.io/badge/Agentic%20Workflows-38BDF8?style=flat-square&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-black?style=flat-square&logo=framer&logoColor=white)
-
-### ⚙️ Backend & Frameworks
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-
-### 🗄 Database & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white)
-
-### 🛠 Tools & APIs
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Gmail API](https://img.shields.io/badge/Gmail%20API-EA4335?style=flat-square&logo=gmail&logoColor=white)
-
----
-
-## `> ls projects/ --sort=featured`
-
-<details open>
-<summary><b>🧠 LLM Integrated Rule Management Platform &nbsp;·&nbsp; <code>Featured</code></b></summary>
-
-<br/>
-
-> A fully loaded **AI-powered rule builder system** with intelligent rule generation, live database connectivity, manual rule creation, MCP sandbox integrations, LLM workflows, and premium UI/UX.
-
-**Highlights**
-
-- ✅ AI-powered rule intelligence with LLM integrated workflows
-- ✅ Live database architecture with Sandbox MCP integration
-- ✅ Framer Motion premium UI — manual + intelligent rule builder
-
-**Stack**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square)
-![Database Systems](https://img.shields.io/badge/Database%20Systems-4479A1?style=flat-square)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-black?style=flat-square&logo=framer&logoColor=white)
-
-</details>
-
----
+| Project | What I built | Links |
+| --- | --- | --- |
+| **Enterprise Agentic RAG & Evaluation** | Multi-stage document retrieval with semantic chunking, vector search, query decomposition, and a rubric-based quality gate for enterprise answers. | [Case study](https://gunvanth.dev/?space=agentic-rag-chatbot) |
+| **StockGenius / AskGenius** | Tool-calling market research, SSE streaming, numeric verification, 6+ broker OAuth integrations, and offline-resilient WebSocket and IndexedDB sync. | [Case study](https://gunvanth.dev/?space=stockgenius-ai-trading) |
+| **AAVI Labs Enterprise Platform** | 25+ product and Center of Excellence routes, AI product showcases, and a Firebase / Azure publishing workflow. | [Case study](https://gunvanth.dev/?space=aavi-labs-service-platform) · [Live site](https://aavilabs.com/) |
+| **DataX / DataGlow.ai** | SAP BW modernization proof of concept using a ReAct workflow for ontology lookup, DuckDB batch rules, and human approval before S/4HANA writeback. | [Case study](https://gunvanth.dev/?space=datax-enterprise-semantic-platform) |
+| **Deskhand / ULTRON** | Sandboxed computer-use proof of concept with a fast intent router, a multi-step planner, four-stage action validation, audit receipts, and a persistent API call budget. | [Case study](https://gunvanth.dev/?space=deskhand-ultron-computer-agent) |
+| **ThinkOva / LvlUp** | EdTech commerce and learning integrations with dual-database failover, Cashfree webhook verification, enrollment checks, and automated checkout reminders. | [Case study](https://gunvanth.dev/?space=thinkova-edtech-platform) · [Live site](https://www.thinkova.ai/) |
+| **SAP Supply Chain Control Plane / Rootwise** | Neo4j Graph-RAG for supplier-delay impact analysis, typed evidence with SAP table provenance, and a cost-variance analysis workspace. | [Case study](https://gunvanth.dev/?space=sap-supply-chain-graph-rag) |
+| **NexaCore / AI Rule Builder / Sentinel** | ReAct chat with persistent PostgreSQL retrieval, a visual rule designer and simulation lab, validated Agent Data Protocol (ADP) exports for supervised fine-tuning, and phishing detection for email and SMS. | [Case study](https://gunvanth.dev/?space=nexacore-adp-sentinel) · [NexaCore](https://github.com/gunwanth/FuboticsAI) · [Rule builder](https://github.com/gunwanth/RuleManagement) · [Sentinel / SafeChat](https://github.com/gunwanth/Safechat_Intelligent_Messaging_System) |
+| **Portfolio and Engineering Wiki** | React and FastAPI portfolio with interactive pipeline traces, architecture decision records, benchmark notes, and a static résumé fallback. | [Repository](https://github.com/gunwanth/web_portfolio-main) · [Portfolio](https://gunvanth.dev/) |
 
 <details>
-<summary><b>🤖 Multi-Agent Orchestration System</b></summary>
+<summary>Earlier projects and other repositories</summary>
 
-<br/>
-
-> Built intelligent **self-learning agent ecosystems** with orchestration, agent communication, memory systems, and **Agent Data Protocol (ADP)** integrations for structured workflows and intelligent automation.
-
-**Highlights**
-
-- ✅ Multi-agent orchestration with self-learning agents
-- ✅ Tool coordination & ADP + MCP integrations
-- ✅ Structured workflow automation
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-2563EB?style=flat-square)
-![ADP](https://img.shields.io/badge/ADP-2563EB?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-0F172A?style=flat-square)
-![Agent Systems](https://img.shields.io/badge/Agent%20Systems-1E40AF?style=flat-square)
+- [Automated EDA and preprocessing](https://github.com/gunwanth/EDA-project) — Streamlit workbench for interactive data exploration, imputation, outlier detection, feature engineering, and PCA. Fork of Yashwanth1026/EDA.
+- [Disease Analyzer](https://github.com/gunwanth/Disease_Analyzer) — symptom-based ensemble ML project.
+- [MERN Stock Tracker](https://github.com/gunwanth/stock_tracker) — stock search, historical charts, and authenticated watchlists.
+- [Agent Data Protocol fork](https://github.com/gunwanth/agent-data-protocol) · [Invoice Memory System](https://github.com/gunwanth/invoice-memory-system) · [Google Play Store Analytics](https://github.com/gunwanth/Google_PlayStore_data_analytics) · [Smart Traffic Flow Analyzer](https://github.com/gunwanth/Smart_Traffic_flow_Analyzer).
+- [All repositories](https://github.com/gunwanth?tab=repositories)
 
 </details>
 
----
+## Evaluations and reliability checks
+
+The figures below are reported in the linked portfolio case studies. Each result applies to its corresponding test suite or example scenario.
+
+| System | What was checked | Reported result |
+| --- | --- | --- |
+| [Enterprise Agentic RAG](https://gunvanth.dev/?space=agentic-rag-chatbot) | Retrieval precision, answer faithfulness, completeness, tone consistency, and end-to-end latency on enterprise FAQ and Center of Excellence queries. | **96.2%** rubric faithfulness, **91.8%** top-K retrieval precision, **390 ms** end-to-end p95 including the rubric gate. |
+| [AskGenius](https://gunvanth.dev/?space=stockgenius-ai-trading) | Generated financial figures against source data, plus cached rendering and reconnect behavior under Slow 3G and offline scenarios. | **0.0% numeric drift** in the verifier suite and **0 blank screens** in the reported network tests. |
+| [DataX](https://gunvanth.dev/?space=datax-enterprise-semantic-platform) and [SAP Graph-RAG](https://gunvanth.dev/?space=sap-supply-chain-graph-rag) | DuckDB anomaly quarantine, schema-valid payloads, and fact-level SAP table provenance. | **38 ms** S/4HANA payload synthesis in the DataX proof of concept. The Graph-RAG example cited the source table for every reported fact and correctly excluded an unaffected order. |
+| [Deskhand / ULTRON](https://gunvanth.dev/?space=deskhand-ultron-computer-agent) | Low-complexity routing, validation before actions, and persistent call-budget enforcement. | **Under 300 ms** for the fast path in the proof of concept, with a **150-call** budget cap. |
+| [ThinkOva](https://gunvanth.dev/?space=thinkova-edtech-platform) | Enrollment state, webhook signatures, and course access during pending payment. | **0 unpaid course accesses** in the reported checks. |
+| [AAVI Labs Platform](https://gunvanth.dev/?space=aavi-labs-service-platform) | Startup behavior with missing Firebase configuration and Lighthouse SEO. | **No unhandled startup crashes** in the missing-config checks and **98/100** Lighthouse SEO. |
+
+## Engineering knowledge base
+
+The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blueprints and three accepted architecture decisions. It documents the trade-offs behind rubric-gated RAG, neuro-symbolic Graph-RAG for ERP, sandboxed computer-use agents, and fault-tolerant commerce and real-time sync. The decision records cover deterministic checks, offline fallbacks, and fast-path routing with explicit token and call budgets.
+
+- [Agentic RAG system guide](https://github.com/gunwanth/FuboticsAI/blob/main/AGENTIC_RAG_SYSTEM_GUIDE.md) · [RAG architecture plan](https://github.com/gunwanth/FuboticsAI/blob/main/RAG_ARCHITECTURE_PLAN.md)
+- [Semantic State Network](https://github.com/gunwanth/FuboticsAI/blob/main/SEMANTIC_STATE_NETWORK.md) · [Engineering runbook](https://github.com/gunwanth/FuboticsAI/blob/main/ENGINEERING_UPDATES_RUNBOOK.md)
+- [Agent Data Protocol reference](https://www.agentdataprotocol.com/)
+
+## Tech stack
+
+| Area | Technologies and practices |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, SQL, Java, C |
+| **AI systems** | Azure OpenAI, GPT-4o, SambaNova, Hugging Face, ReAct, multi-agent orchestration, MCP, ADP, prompt engineering, structured outputs |
+| **Retrieval and evaluation** | Semantic search, vector embeddings, vector databases, Neo4j and Cypher, Graph-RAG, rubric scoring, Pydantic evidence contracts, deterministic verifiers |
+| **Backend and integrations** | FastAPI, Flask, Django, Node.js, Express, REST, SSE, WebSockets, OAuth, webhooks |
+| **Frontend** | React, Next.js, Tailwind CSS, Framer Motion, React Flow, Streamlit, IndexedDB |
+| **Data and ML** | PostgreSQL, MongoDB Atlas, Redis, SQLite, Supabase, MySQL, Oracle, DuckDB, Databricks, Pandas, NumPy, scikit-learn, Plotly, Power BI |
+| **Cloud and delivery** | Firebase, Azure Blob Storage, Microsoft Graph, Google Cloud, Docker, Git, GitHub Actions, CI/CD, Playwright, pytest, Postman |
+
+## Work experience
+
+| Role | Work and outcomes |
+| --- | --- |
+| **Full Stack AI Engineer · AAVI Labs**<br>Mar 2026 – Present | Own architecture, implementation, evaluation, and release for enterprise AI features. Delivered the rubric-gated RAG concierge and a 25+ route service and product platform. |
+| **Data Analyst Intern · Naveen PVC Bend Works & Marketing Agencies**<br>Jan – Mar 2025 | Delivered 5+ Power BI dashboards, cut reporting turnaround by 40%, and supported a production server that handled 700+ requests. |
+| **AI/ML Virtual Intern · AICTE Eduskills, Cohort 9**<br>Jul – Sep 2024 | Automated lab workflows with Python and worked with Google Cloud generative AI, compute, and storage services. |
+
+## Education, leadership, and credentials
+
+- **B.Tech in Computer Science and Engineering (AI & ML)** · Gayatri Vidya Parishad College of Engineering · 2022–2026 · CGPA 7.8/10.
+- **AI Club Tech Lead** · Ran two hands-on AI/ML workshops and mentored five junior students.
+- **Google Cloud and AICTE Eduskills** · Google Cloud Study Jam badges in Generative AI and Cloud Computing, and the Google Cloud Generative AI Virtual Internship certificate.
+- **Additional training** · Prompt engineering and cognitive AI, Power BI and business data analytics, Python for data science, Java programming, and enterprise virtual experience with Accenture and PwC.
+- **Juspay Hiring Challenge 2025** · Qualified for Round 1.2.
+
+## Current focus
+
+- Retrieval and response evals for agentic RAG, with separate checks for context relevance, answer quality, and tool results.
+- Graph-RAG with explicit evidence for multi-hop enterprise queries.
+- Sandboxed computer-use workflows with measurable latency, auditable actions, and approval gates.
+- Full-stack AI delivery with observable APIs, offline fallbacks, and reliable integrations.
+
+## GitHub activity
+
+[Repositories](https://github.com/gunwanth?tab=repositories) · [Contributions](https://github.com/gunwanth#contribution-graph)
 
 <details>
-<summary><b>💬 End-to-End AI Chatbot</b></summary>
+<summary>Contribution activity graph</summary>
 
-<br/>
-
-> Intelligent chatbot system with **LLM integration, RAG pipelines, contextual workflows, memory systems, and scalable backend orchestration**.
-
-**Highlights**
-
-- ✅ LLM Integration with RAG architecture
-- ✅ Context-aware conversations & intelligent workflows
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-2563EB?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![GitHub contribution activity for gunwanth](https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&theme=tokyo-night&hide_border=true)
 
 </details>
-
----
-
-<details>
-<summary><b>📊 Advanced Automated EDA & ML Interpretation Platform</b></summary>
-
-<br/>
-
-> Interactive ML engineering platform for **automated EDA, preprocessing, feature engineering, dimensionality reduction, visualization, and intelligent data interpretation**.
-
-**Highlights**
-
-- ✅ Automated preprocessing, PCA & feature engineering
-- ✅ Advanced imputation methods & outlier detection
-- ✅ Interactive visual analytics
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-
-</details>
-
----
-
-<details>
-<summary><b>🧬 Disease Prediction System</b></summary>
-
-<br/>
-
-> Intelligent disease prediction platform using **ensemble learning models**, symptom-based analysis, and predictive healthcare workflows.
-
-**Stack**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square)
-
-</details>
-
----
-
-<details>
-<summary><b>📈 Stock Tracker — MERN Application</b></summary>
-
-<br/>
-
-> Full-stack stock tracking platform enabling users to **search, monitor, save, and visualize stock performance trends** over historical periods.
-
-**Highlights**
-
-- ✅ Real-time stock search & graph visualizations
-- ✅ Auth0 authentication & portfolio tracking
-
-**Stack**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Auth0](https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white)
-
-</details>
-
----
-
-## `> cat github_stats.json`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gunwanth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020510&title_color=38BDF8&icon_color=2563EB&text_color=94a3b8&border_radius=12"/>
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=gunwanth&theme=tokyonight&hide_border=true&background=020510&ring=2563EB&fire=38BDF8&currStreakLabel=38BDF8&border_radius=12"/>
-
-<br/><br/>
-
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&theme=tokyo-night&hide_border=true&bg_color=020510&color=38BDF8&line=2563EB&point=ffffff"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunwanth&layout=compact&theme=tokyonight&hide_border=true&bg_color=020510&title_color=38BDF8&text_color=94a3b8&border_radius=12"/>
-
-</div>
-
----
-
-## `> cat certifications.log`
-
-| # | Certification / Experience | Category |
-|---|---|---|
-| 01 | ☁️ **Google Cloud AI-ML Internship** | Internship · GCP |
-| 02 | 🤖 **AICTE Eduskills — Generative AI/ML** | Certification |
-| 03 | 📊 **Data Analytics Internship** | Internship |
-| 04 | 📉 **Power BI** | Data Visualization |
-| 05 | 💬 **Prompt Engineering** | Certification |
-| 06 | 🐍 **Python Programming** | Certification |
-| 07 | ☕ **Java Programming** | Certification |
-
----
-
-## `> tail -f currently_learning.stream`
-
-```
-[ACTIVE]  → Agentic AI Systems .............. ████████████░░  building
-[ACTIVE]  → Autonomous Workflows ............ ██████████░░░░  orchestrating
-[ACTIVE]  → Self-Learning Agents ............ █████████░░░░░  training
-[ACTIVE]  → Multi-Agent Communication ....... ████████░░░░░░  designing
-[ACTIVE]  → Scalable AI Architectures ....... ███████░░░░░░░  architecting
-[ACTIVE]  → Reinforcement Learning .......... ██████░░░░░░░░  exploring
-[ACTIVE]  → Advanced System Design .......... █████████████░  refining
-```
-
----
-
-## `> cat what_i_bring.md`
-
-<div align="center">
-
-|  | Capability | Description |
-|:---:|:---|:---|
-| 🧠 | **AI Systems Engineering** | Designing intelligent systems from scratch — LLMs, agents, RAG, MCP |
-| 🏗 | **Full Stack Product Dev** | End-to-end applications from DB schema to polished UI |
-| 🔄 | **Agentic Workflow Design** | Multi-agent pipelines, tool orchestration, memory systems |
-| 📊 | **ML Data Pipelines** | Automated EDA, feature engineering, model interpretation |
-| 🎨 | **Premium UI/UX Thinking** | Framer Motion animations, design systems, interactive interfaces |
-| ⚡ | **Scalable Problem Solving** | System design, performance optimization, architecture patterns |
-
-</div>
-
----
-
-## `> ping gunvanth`
-
-<div align="center">
-
-**Let's build something intelligent together.**
-
-<br/>
-
-<a href="mailto:gunvanth752004@gmail.com">
-  <img src="https://img.shields.io/badge/📧%20Email%20Me-gunvanth752004%40gmail.com-EA4335?style=for-the-badge"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/gunvanth-m">
-  <img src="https://img.shields.io/badge/💼%20LinkedIn-gunvanth--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://web-portfolio-main-one.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Now-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:2563eb,50:0f1e3d,100:020510&section=footer&text=%E2%AD%90%20Building%20Intelligent%20Systems%2C%20One%20Project%20at%20a%20Time%20%E2%AD%90&fontSize=16&fontColor=94a3b8&animation=fadeIn&fontAlignY=65"/>
-
-</div>
