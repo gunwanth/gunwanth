@@ -121,10 +121,10 @@ The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blu
 
 ## ![GitHub activity](profile-assets/activity.gif)
 
-[Repositories](https://github.com/gunwanth?tab=repositories) · [Contributions](https://github.com/gunwanth#contribution-graph)
+GitHub calendar snapshot through December 04, 2026. [See live contributions](https://github.com/gunwanth#contribution-graph). · [Repositories](https://github.com/gunwanth?tab=repositories)
 
 <a href="https://github.com/gunwanth#contribution-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&amp;bg_color=0a1224&amp;color=a9bfdc&amp;line=76c8ff&amp;point=78ecdf&amp;area=true&amp;area_color=22588a&amp;hide_border=true" width="960" alt="GitHub contribution activity for gunwanth" />
+  <img src="profile-assets/contributions.gif" width="960" alt="Calendar of 993 contributions shown on GitHub between November 30, 2025 and December 04, 2026" />
 </a>
 
 <a name="profile-connect"></a>
