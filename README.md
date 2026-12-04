@@ -1,134 +1,101 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020510,50:0f1e3d,100:2563eb&text=Gunvanth%20Madabattula&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20AI%20Engineer%20%E2%80%A2%20RAG%20%26%20Agentic%20Systems&descAlignY=60&descSize=18"/></div><div align="center"><a href="mailto:gunvanth752004@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-gunvanth752004-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/gunvanth-m">
-  <img src="https://img.shields.io/badge/LinkedIn-gunvanth--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://gunvanth.duckdns.org/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=gunwanth&label=Profile%20Views&color=2563EB&style=for-the-badge"/>
+# Gunvanth Madabattula
 
+**Full Stack AI Engineer at AAVI Labs** · Visakhapatnam, India
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Enterprise+Search+%7C+RAG+%26+Graph-RAG;LLM+Evaluation+%7C+Tool-Calling+Agents;Full+Stack+AI+Engineering+%7C+Reliable+Systems"/></div>> whoami
-I'm a Full Stack AI Engineer at AAVIL, building enterprise search, agentic workflows and full-stack platforms with an emphasis on retrieval quality, answer evaluation and reliable delivery.
-name: Gunvanth Madabattula
-role: Full Stack AI Engineer
-company: AAVIL
-location: Visakhapatnam, India (Remote)
-education: B.Tech — Computer Science & Engineering (AI & ML)
-focus: [RAG, Graph-RAG, LLM Evaluation, Agentic AI, System Design]
-portfolio: https://gunvanth.duckdns.org
-> cat engineering_impact.md
-25+ enterprise routes	6+ broker OAuth integrations	40% less reporting time	700+ application requests
-AAVI Labs	StockGenius	Power BI automation	Server operations
+I build agentic retrieval-augmented generation (RAG) systems, knowledge-graph applications, and the full-stack products that run them. My work spans retrieval and tool orchestration, LLM evaluation, backend APIs, and production delivery. I use rubrics to score generated answers, deterministic checks to verify numbers and state changes, and human approval for sensitive writebacks.
 
+[Portfolio](https://gunvanth.dev/) · [Architecture wiki](https://gunvanth.dev/?space=wiki) · [Résumé](https://gunvanth.dev/Gunvanth_Madabattula_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/gunvanth-m/) · [Email](mailto:gunvanth752004@gmail.com)
 
-> ls projects/ --featured
-Explore the architecture and implementation details in my portfolio case studies.
-Project	Engineering focus
-AI Chatbot	Enterprise knowledge retrieval, Azure OpenAI RAG and rubric-based answer evaluation
-StockGenius (SGAI)	Multi-market FinTech, AskGenius streaming tool-calling agent, numeric verification, broker OAuth and offline resilience
-AAVI Labs	Enterprise portal with 25+ routes, AI product showcases and Firebase/Azure CMS
-DataX (DataGlow.ai)	ReAct agent pipeline for SAP BW, knowledge graphs, S/4HANA and Databricks modernization
-Deskhand & ULTRON	GPT-4o Vision, Playwright computer-use runtime, dual-brain routing and staged action validation
-ThinkOva (LvlUp)	Dual-database failover, Cashfree v3 payment state machine and multi-channel automation
-SAP Supply Chain & Rootwise GVC	Neo4j Graph-RAG, dependency impact analysis and cost variance diagnostics
-NexaCore, ADP & Sentinel	ReAct chat, AI rule management, SFT trajectory protocol and phishing defense
+Open to AI engineering and full-stack roles.
 
+## Projects and artifacts
 
-> cat architecture.md
-Architecture	Approach
-Agentic RAG	Semantic retrieval, tool orchestration and post-generation rubric checks
-Neuro-symbolic Graph-RAG	Neo4j, parameterized Cypher, DuckDB and typed evidence contracts
-Computer-use agents	Fast intent routing, DAG planning and staged Ghost Validation
-Fault-tolerant platforms	IndexedDB caching, circuit breakers, WebSocket recovery and signed webhooks
+| Project | What I built | Links |
+| --- | --- | --- |
+| **Enterprise Agentic RAG & Evaluation** | Multi-stage document retrieval with semantic chunking, vector search, query decomposition, and a rubric-based quality gate for enterprise answers. | [Case study](https://gunvanth.dev/?space=agentic-rag-chatbot) |
+| **StockGenius / AskGenius** | Tool-calling market research, SSE streaming, numeric verification, 6+ broker OAuth integrations, and offline-resilient WebSocket and IndexedDB sync. | [Case study](https://gunvanth.dev/?space=stockgenius-ai-trading) |
+| **AAVI Labs Enterprise Platform** | 25+ product and Center of Excellence routes, AI product showcases, and a Firebase / Azure publishing workflow. | [Case study](https://gunvanth.dev/?space=aavi-labs-service-platform) · [Live site](https://aavilabs.com/) |
+| **DataX / DataGlow.ai** | SAP BW modernization proof of concept using a ReAct workflow for ontology lookup, DuckDB batch rules, and human approval before S/4HANA writeback. | [Case study](https://gunvanth.dev/?space=datax-enterprise-semantic-platform) |
+| **Deskhand / ULTRON** | Sandboxed computer-use proof of concept with a fast intent router, a multi-step planner, four-stage action validation, audit receipts, and a persistent API call budget. | [Case study](https://gunvanth.dev/?space=deskhand-ultron-computer-agent) |
+| **ThinkOva / LvlUp** | EdTech commerce and learning integrations with dual-database failover, Cashfree webhook verification, enrollment checks, and automated checkout reminders. | [Case study](https://gunvanth.dev/?space=thinkova-edtech-platform) · [Live site](https://www.thinkova.ai/) |
+| **SAP Supply Chain Control Plane / Rootwise** | Neo4j Graph-RAG for supplier-delay impact analysis, typed evidence with SAP table provenance, and a cost-variance analysis workspace. | [Case study](https://gunvanth.dev/?space=sap-supply-chain-graph-rag) |
+| **NexaCore / AI Rule Builder / Sentinel** | ReAct chat with persistent PostgreSQL retrieval, a visual rule designer and simulation lab, validated Agent Data Protocol (ADP) exports for supervised fine-tuning, and phishing detection for email and SMS. | [Case study](https://gunvanth.dev/?space=nexacore-adp-sentinel) · [NexaCore](https://github.com/gunwanth/FuboticsAI) · [Rule builder](https://github.com/gunwanth/RuleManagement) · [Sentinel / SafeChat](https://github.com/gunwanth/Safechat_Intelligent_Messaging_System) |
+| **Portfolio and Engineering Wiki** | React and FastAPI portfolio with interactive pipeline traces, architecture decision records, benchmark notes, and a static résumé fallback. | [Repository](https://github.com/gunwanth/web_portfolio-main) · [Portfolio](https://gunvanth.dev/) |
 
+<details>
+<summary>Earlier projects and other repositories</summary>
 
-Engineering principles: deterministic validation before trusting model outputs; explicit fallback paths; bounded agent execution and token budgets; human approval for sensitive actions.
-> ls tech-stack/
-Languages
+- [Automated EDA and preprocessing](https://github.com/gunwanth/EDA-project) — Streamlit workbench for interactive data exploration, imputation, outlier detection, feature engineering, and PCA. Fork of Yashwanth1026/EDA.
+- [Disease Analyzer](https://github.com/gunwanth/Disease_Analyzer) — symptom-based ensemble ML project.
+- [MERN Stock Tracker](https://github.com/gunwanth/stock_tracker) — stock search, historical charts, and authenticated watchlists.
+- [Agent Data Protocol fork](https://github.com/gunwanth/agent-data-protocol) · [Invoice Memory System](https://github.com/gunwanth/invoice-memory-system) · [Google Play Store Analytics](https://github.com/gunwanth/Google_PlayStore_data_analytics) · [Smart Traffic Flow Analyzer](https://github.com/gunwanth/Smart_Traffic_flow_Analyzer).
+- [All repositories](https://github.com/gunwanth?tab=repositories)
 
+</details>
 
+## Evaluations and reliability checks
 
+The figures below are reported in the linked portfolio case studies. Each result applies to its corresponding test suite or example scenario.
 
+| System | What was checked | Reported result |
+| --- | --- | --- |
+| [Enterprise Agentic RAG](https://gunvanth.dev/?space=agentic-rag-chatbot) | Retrieval precision, answer faithfulness, completeness, tone consistency, and end-to-end latency on enterprise FAQ and Center of Excellence queries. | **96.2%** rubric faithfulness, **91.8%** top-K retrieval precision, **390 ms** end-to-end p95 including the rubric gate. |
+| [AskGenius](https://gunvanth.dev/?space=stockgenius-ai-trading) | Generated financial figures against source data, plus cached rendering and reconnect behavior under Slow 3G and offline scenarios. | **0.0% numeric drift** in the verifier suite and **0 blank screens** in the reported network tests. |
+| [DataX](https://gunvanth.dev/?space=datax-enterprise-semantic-platform) and [SAP Graph-RAG](https://gunvanth.dev/?space=sap-supply-chain-graph-rag) | DuckDB anomaly quarantine, schema-valid payloads, and fact-level SAP table provenance. | **38 ms** S/4HANA payload synthesis in the DataX proof of concept. The Graph-RAG example cited the source table for every reported fact and correctly excluded an unaffected order. |
+| [Deskhand / ULTRON](https://gunvanth.dev/?space=deskhand-ultron-computer-agent) | Low-complexity routing, validation before actions, and persistent call-budget enforcement. | **Under 300 ms** for the fast path in the proof of concept, with a **150-call** budget cap. |
+| [ThinkOva](https://gunvanth.dev/?space=thinkova-edtech-platform) | Enrollment state, webhook signatures, and course access during pending payment. | **0 unpaid course accesses** in the reported checks. |
+| [AAVI Labs Platform](https://gunvanth.dev/?space=aavi-labs-service-platform) | Startup behavior with missing Firebase configuration and Lighthouse SEO. | **No unhandled startup crashes** in the missing-config checks and **98/100** Lighthouse SEO. |
 
+## Engineering knowledge base
 
-AI / ML & Data
+The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blueprints and three accepted architecture decisions. It documents the trade-offs behind rubric-gated RAG, neuro-symbolic Graph-RAG for ERP, sandboxed computer-use agents, and fault-tolerant commerce and real-time sync. The decision records cover deterministic checks, offline fallbacks, and fast-path routing with explicit token and call budgets.
 
+- [Agentic RAG system guide](https://github.com/gunwanth/FuboticsAI/blob/main/AGENTIC_RAG_SYSTEM_GUIDE.md) · [RAG architecture plan](https://github.com/gunwanth/FuboticsAI/blob/main/RAG_ARCHITECTURE_PLAN.md)
+- [Semantic State Network](https://github.com/gunwanth/FuboticsAI/blob/main/SEMANTIC_STATE_NETWORK.md) · [Engineering runbook](https://github.com/gunwanth/FuboticsAI/blob/main/ENGINEERING_UPDATES_RUNBOOK.md)
+- [Agent Data Protocol reference](https://www.agentdataprotocol.com/)
 
+## Tech stack
 
+| Area | Technologies and practices |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, SQL, Java, C |
+| **AI systems** | Azure OpenAI, GPT-4o, SambaNova, Hugging Face, ReAct, multi-agent orchestration, MCP, ADP, prompt engineering, structured outputs |
+| **Retrieval and evaluation** | Semantic search, vector embeddings, vector databases, Neo4j and Cypher, Graph-RAG, rubric scoring, Pydantic evidence contracts, deterministic verifiers |
+| **Backend and integrations** | FastAPI, Flask, Django, Node.js, Express, REST, SSE, WebSockets, OAuth, webhooks |
+| **Frontend** | React, Next.js, Tailwind CSS, Framer Motion, React Flow, Streamlit, IndexedDB |
+| **Data and ML** | PostgreSQL, MongoDB Atlas, Redis, SQLite, Supabase, MySQL, Oracle, DuckDB, Databricks, Pandas, NumPy, scikit-learn, Plotly, Power BI |
+| **Cloud and delivery** | Firebase, Azure Blob Storage, Microsoft Graph, Google Cloud, Docker, Git, GitHub Actions, CI/CD, Playwright, pytest, Postman |
 
+## Work experience
 
+| Role | Work and outcomes |
+| --- | --- |
+| **Full Stack AI Engineer · AAVI Labs**<br>Mar 2026 – Present | Own architecture, implementation, evaluation, and release for enterprise AI features. Delivered the rubric-gated RAG concierge and a 25+ route service and product platform. |
+| **Data Analyst Intern · Naveen PVC Bend Works & Marketing Agencies**<br>Jan – Mar 2025 | Delivered 5+ Power BI dashboards, cut reporting turnaround by 40%, and supported a production server that handled 700+ requests. |
+| **AI/ML Virtual Intern · AICTE Eduskills, Cohort 9**<br>Jul – Sep 2024 | Automated lab workflows with Python and worked with Google Cloud generative AI, compute, and storage services. |
 
+## Education, leadership, and credentials
 
+- **B.Tech in Computer Science and Engineering (AI & ML)** · Gayatri Vidya Parishad College of Engineering · 2022–2026 · CGPA 7.8/10.
+- **AI Club Tech Lead** · Ran two hands-on AI/ML workshops and mentored five junior students.
+- **Google Cloud and AICTE Eduskills** · Google Cloud Study Jam badges in Generative AI and Cloud Computing, and the Google Cloud Generative AI Virtual Internship certificate.
+- **Additional training** · Prompt engineering and cognitive AI, Power BI and business data analytics, Python for data science, Java programming, and enterprise virtual experience with Accenture and PwC.
+- **Juspay Hiring Challenge 2025** · Qualified for Round 1.2.
 
+## Current focus
 
-Web & APIs
+- Retrieval and response evals for agentic RAG, with separate checks for context relevance, answer quality, and tool results.
+- Graph-RAG with explicit evidence for multi-hop enterprise queries.
+- Sandboxed computer-use workflows with measurable latency, auditable actions, and approval gates.
+- Full-stack AI delivery with observable APIs, offline fallbacks, and reliable integrations.
 
+## GitHub activity
 
+[Repositories](https://github.com/gunwanth?tab=repositories) · [Contributions](https://github.com/gunwanth#contribution-graph)
 
+<details>
+<summary>Contribution activity graph</summary>
 
+![GitHub contribution activity for gunwanth](https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&theme=tokyo-night&hide_border=true)
 
-
-
-
-
-Databases & Cloud
-
-
-
-
-
-
-
-
-
-
-Engineering & Tooling
-
-
-
-
-
-
-> cat experience.log
-Full Stack AI Engineer · AAVIL | Mar 2026 – Present
-Enterprise AI applications, RAG pipelines, LLM quality evaluation, API and database validation, cloud CMS, CI/CD and end-to-end feature delivery.
-
-Data Analyst Intern · Naveen PVC Bend Works & Marketing Agencies | Jan – Mar 2025
-Built 5+ Power BI dashboards, reduced reporting turnaround by 40%, and supported a server handling 700+ application requests.
-
-AI/ML Virtual Intern · AICTE Eduskills, Cohort 9 | Jul – Sep 2024
-Python workflow automation, generative AI and Google Cloud projects.
-> cat education_and_recognition.md
-B.Tech, Computer Science & Engineering (AI & ML) — Gayatri Vidya Parishad College of Engineering | 2022–2026 | CGPA: 7.8/10
-- AI Club Tech Lead — conducted 2 workshops and mentored 5 junior students.
-- Google Cloud Study Jam badges — Generative AI and Cloud Computing.
-- Juspay Hiring Challenge 2025 — Round 1.2 qualifier.
-- Certifications in generative AI, prompt engineering, Power BI, Python, data analytics and Java.
-> cat github_stats.json
-<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=gunwanth&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020510&title_color=38BDF8&icon_color=2563EB&text_color=94a3b8&border_radius=12"/>
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=gunwanth&theme=tokyonight&hide_border=true&background=020510&ring=2563EB&fire=38BDF8&currStreakLabel=38BDF8&border_radius=12"/>
-
-
-<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=gunwanth&theme=tokyo-night&hide_border=true&bg_color=020510&color=38BDF8&line=2563EB&point=ffffff"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunwanth&layout=compact&theme=tokyonight&hide_border=true&bg_color=020510&title_color=38BDF8&text_color=94a3b8&border_radius=12"/></div>> ping gunvanth
-<div align="center">Building AI systems with measurable quality and reliable engineering.
-
-<a href="mailto:gunvanth752004@gmail.com">
-  <img src="https://img.shields.io/badge/📧%20Email%20Me-gunvanth752004%40gmail.com-EA4335?style=for-the-badge"/>
-</a>
-
-
-<a href="https://www.linkedin.com/in/gunvanth-m">
-  <img src="https://img.shields.io/badge/💼%20LinkedIn-gunvanth--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://gunvanth.duckdns.org/">
-  <img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20Now-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a></div><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:2563eb,50:0f1e3d,100:020510&section=footer&text=%E2%AD%90%20Building%20Intelligent%20Systems%2C%20One%20Project%20at%20a%20Time%20%E2%AD%90&fontSize=16&fontColor=94a3b8&animation=fadeIn&fontAlignY=65"/></div>
+</details>
