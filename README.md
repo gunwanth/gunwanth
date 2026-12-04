@@ -131,6 +131,6 @@ GitHub calendar snapshot through December 04, 2026. [See live contributions](htt
 
 ## ![Connect](profile-assets/connect.gif)
 
-Open to AI engineering and full-stack roles. [Email](mailto:gunvanth752004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gunvanth-m/) · [Portfolio](https://gunvanth.dev/)
+Open to AI engineering and full-stack roles. [Email](mailto:gunvanth752004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gunvanth-m/) · [Portfolio](https://gunvanth.duckdns.org/)
 
 <img src="profile-assets/profile-footer.gif" width="960" alt="" />
