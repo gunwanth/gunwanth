@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://gunvanth.duckdns.org/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?logo=googlechrome&amp;style=for-the-badge&amp;logoColor=white" /></a>
-  <a href="https://gunvanth.dev/?space=wiki"><img alt="Architecture wiki" src="https://img.shields.io/badge/Architecture%20Wiki-284771?logo=gitbook&amp;style=for-the-badge&amp;logoColor=white" /></a>
-  <a href="https://gunvanth.dev/Gunvanth_Madabattula_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-334B68?logo=readthedocs&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="https://gunvanth.duckdns.org/?space=wiki"><img alt="Architecture wiki" src="https://img.shields.io/badge/Architecture%20Wiki-284771?logo=gitbook&amp;style=for-the-badge&amp;logoColor=white" /></a>
+  <a href="https://gunvanth.duckdns.org/Gunvanth_Madabattula_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-334B68?logo=readthedocs&amp;style=for-the-badge&amp;logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/gunvanth-m/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&amp;style=for-the-badge&amp;logoColor=white" /></a>
   <a href="mailto:gunvanth752004@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?logo=gmail&amp;style=for-the-badge&amp;logoColor=white" /></a>
 </p>
@@ -26,15 +26,15 @@ I build agentic retrieval-augmented generation (RAG) systems, knowledge-graph ap
 
 | Project | What I built | Links |
 | --- | --- | --- |
-| **Enterprise Agentic RAG & Evaluation** | Multi-stage document retrieval with semantic chunking, vector search, query decomposition, and a rubric-based quality gate for enterprise answers. | [Case study](https://gunvanth.dev/?space=agentic-rag-chatbot) |
-| **StockGenius / AskGenius** | Tool-calling market research, SSE streaming, numeric verification, 6+ broker OAuth integrations, and offline-resilient WebSocket and IndexedDB sync. | [Case study](https://gunvanth.dev/?space=stockgenius-ai-trading) |
-| **AAVI Labs Enterprise Platform** | 25+ product and Center of Excellence routes, AI product showcases, and a Firebase / Azure publishing workflow. | [Case study](https://gunvanth.dev/?space=aavi-labs-service-platform) · [Live site](https://aavilabs.com/) |
-| **DataX / DataGlow.ai** | SAP BW modernization proof of concept using a ReAct workflow for ontology lookup, DuckDB batch rules, and human approval before S/4HANA writeback. | [Case study](https://gunvanth.dev/?space=datax-enterprise-semantic-platform) |
-| **Deskhand / ULTRON** | Sandboxed computer-use proof of concept with a fast intent router, a multi-step planner, four-stage action validation, audit receipts, and a persistent API call budget. | [Case study](https://gunvanth.dev/?space=deskhand-ultron-computer-agent) |
-| **ThinkOva / LvlUp** | EdTech commerce and learning integrations with dual-database failover, Cashfree webhook verification, enrollment checks, and automated checkout reminders. | [Case study](https://gunvanth.dev/?space=thinkova-edtech-platform) · [Live site](https://www.thinkova.ai/) |
-| **SAP Supply Chain Control Plane / Rootwise** | Neo4j Graph-RAG for supplier-delay impact analysis, typed evidence with SAP table provenance, and a cost-variance analysis workspace. | [Case study](https://gunvanth.dev/?space=sap-supply-chain-graph-rag) |
-| **NexaCore / AI Rule Builder / Sentinel** | ReAct chat with persistent PostgreSQL retrieval, a visual rule designer and simulation lab, validated Agent Data Protocol (ADP) exports for supervised fine-tuning, and phishing detection for email and SMS. | [Case study](https://gunvanth.dev/?space=nexacore-adp-sentinel) · [NexaCore](https://github.com/gunwanth/FuboticsAI) · [Rule builder](https://github.com/gunwanth/RuleManagement) · [Sentinel / SafeChat](https://github.com/gunwanth/Safechat_Intelligent_Messaging_System) |
-| **Portfolio and Engineering Wiki** | React and FastAPI portfolio with interactive pipeline traces, architecture decision records, benchmark notes, and a static résumé fallback. | [Repository](https://github.com/gunwanth/web_portfolio-main) · [Portfolio](https://gunvanth.dev/) |
+| **Enterprise Agentic RAG & Evaluation** | Multi-stage document retrieval with semantic chunking, vector search, query decomposition, and a rubric-based quality gate for enterprise answers. | [Case study](https://gunvanth.duckdns.org/?space=agentic-rag-chatbot) |
+| **StockGenius / AskGenius** | Tool-calling market research, SSE streaming, numeric verification, 6+ broker OAuth integrations, and offline-resilient WebSocket and IndexedDB sync. | [Case study](https://gunvanth.duckdns.org/?space=stockgenius-ai-trading) |
+| **AAVI Labs Enterprise Platform** | 25+ product and Center of Excellence routes, AI product showcases, and a Firebase / Azure publishing workflow. | [Case study](https://gunvanth.duckdns.org/?space=aavi-labs-service-platform) · [Live site](https://aavilabs.com/) |
+| **DataX / DataGlow.ai** | SAP BW modernization proof of concept using a ReAct workflow for ontology lookup, DuckDB batch rules, and human approval before S/4HANA writeback. | [Case study](https://gunvanth.duckdns.org/?space=datax-enterprise-semantic-platform) |
+| **Deskhand / ULTRON** | Sandboxed computer-use proof of concept with a fast intent router, a multi-step planner, four-stage action validation, audit receipts, and a persistent API call budget. | [Case study](https://gunvanth.duckdns.org/?space=deskhand-ultron-computer-agent) |
+| **ThinkOva / LvlUp** | EdTech commerce and learning integrations with dual-database failover, Cashfree webhook verification, enrollment checks, and automated checkout reminders. | [Case study](https://gunvanth.duckdns.org/?space=thinkova-edtech-platform) · [Live site](https://www.thinkova.ai/) |
+| **SAP Supply Chain Control Plane / Rootwise** | Neo4j Graph-RAG for supplier-delay impact analysis, typed evidence with SAP table provenance, and a cost-variance analysis workspace. | [Case study](https://gunvanth.duckdns.org/?space=sap-supply-chain-graph-rag) |
+| **NexaCore / AI Rule Builder / Sentinel** | ReAct chat with persistent PostgreSQL retrieval, a visual rule designer and simulation lab, validated Agent Data Protocol (ADP) exports for supervised fine-tuning, and phishing detection for email and SMS. | [Case study](https://gunvanth.duckdns.org/?space=nexacore-adp-sentinel) · [NexaCore](https://github.com/gunwanth/FuboticsAI) · [Rule builder](https://github.com/gunwanth/RuleManagement) · [Sentinel / SafeChat](https://github.com/gunwanth/Safechat_Intelligent_Messaging_System) |
+| **Portfolio and Engineering Wiki** | React and FastAPI portfolio with interactive pipeline traces, architecture decision records, benchmark notes, and a static résumé fallback. | [Repository](https://github.com/gunwanth/web_portfolio-main) · [Portfolio](https://gunvanth.duckdns.org/) |
 
 <details>
 <summary>Earlier projects and other repositories</summary>
@@ -55,18 +55,18 @@ The figures below are reported in the linked portfolio case studies. Each result
 
 | System | What was checked | Reported result |
 | --- | --- | --- |
-| [Enterprise Agentic RAG](https://gunvanth.dev/?space=agentic-rag-chatbot) | Retrieval precision, answer faithfulness, completeness, tone consistency, and end-to-end latency on enterprise FAQ and Center of Excellence queries. | **96.2%** rubric faithfulness, **91.8%** top-K retrieval precision, **390 ms** end-to-end p95 including the rubric gate. |
-| [AskGenius](https://gunvanth.dev/?space=stockgenius-ai-trading) | Generated financial figures against source data, plus cached rendering and reconnect behavior under Slow 3G and offline scenarios. | **0.0% numeric drift** in the verifier suite and **0 blank screens** in the reported network tests. |
-| [DataX](https://gunvanth.dev/?space=datax-enterprise-semantic-platform) and [SAP Graph-RAG](https://gunvanth.dev/?space=sap-supply-chain-graph-rag) | DuckDB anomaly quarantine, schema-valid payloads, and fact-level SAP table provenance. | **38 ms** S/4HANA payload synthesis in the DataX proof of concept. The Graph-RAG example cited the source table for every reported fact and correctly excluded an unaffected order. |
-| [Deskhand / ULTRON](https://gunvanth.dev/?space=deskhand-ultron-computer-agent) | Low-complexity routing, validation before actions, and persistent call-budget enforcement. | **Under 300 ms** for the fast path in the proof of concept, with a **150-call** budget cap. |
-| [ThinkOva](https://gunvanth.dev/?space=thinkova-edtech-platform) | Enrollment state, webhook signatures, and course access during pending payment. | **0 unpaid course accesses** in the reported checks. |
-| [AAVI Labs Platform](https://gunvanth.dev/?space=aavi-labs-service-platform) | Startup behavior with missing Firebase configuration and Lighthouse SEO. | **No unhandled startup crashes** in the missing-config checks and **98/100** Lighthouse SEO. |
+| [Enterprise Agentic RAG](https://gunvanth.duckdns.org/?space=agentic-rag-chatbot) | Retrieval precision, answer faithfulness, completeness, tone consistency, and end-to-end latency on enterprise FAQ and Center of Excellence queries. | **96.2%** rubric faithfulness, **91.8%** top-K retrieval precision, **390 ms** end-to-end p95 including the rubric gate. |
+| [AskGenius](https://gunvanth.duckdns.org/?space=stockgenius-ai-trading) | Generated financial figures against source data, plus cached rendering and reconnect behavior under Slow 3G and offline scenarios. | **0.0% numeric drift** in the verifier suite and **0 blank screens** in the reported network tests. |
+| [DataX](https://gunvanth.duckdns.org/?space=datax-enterprise-semantic-platform) and [SAP Graph-RAG](https://gunvanth.duckdns.org/?space=sap-supply-chain-graph-rag) | DuckDB anomaly quarantine, schema-valid payloads, and fact-level SAP table provenance. | **38 ms** S/4HANA payload synthesis in the DataX proof of concept. The Graph-RAG example cited the source table for every reported fact and correctly excluded an unaffected order. |
+| [Deskhand / ULTRON](https://gunvanth.duckdns.org/?space=deskhand-ultron-computer-agent) | Low-complexity routing, validation before actions, and persistent call-budget enforcement. | **Under 300 ms** for the fast path in the proof of concept, with a **150-call** budget cap. |
+| [ThinkOva](https://gunvanth.duckdns.org/?space=thinkova-edtech-platform) | Enrollment state, webhook signatures, and course access during pending payment. | **0 unpaid course accesses** in the reported checks. |
+| [AAVI Labs Platform](https://gunvanth.duckdns.org/?space=aavi-labs-service-platform) | Startup behavior with missing Firebase configuration and Lighthouse SEO. | **No unhandled startup crashes** in the missing-config checks and **98/100** Lighthouse SEO. |
 
 <a name="profile-wiki"></a>
 
 ## ![Engineering knowledge base](profile-assets/wiki.gif)
 
-The [architecture wiki](https://gunvanth.dev/?space=wiki) covers four system blueprints and three accepted architecture decisions. It documents the trade-offs behind rubric-gated RAG, neuro-symbolic Graph-RAG for ERP, sandboxed computer-use agents, and fault-tolerant commerce and real-time sync. The decision records cover deterministic checks, offline fallbacks, and fast-path routing with explicit token and call budgets.
+The [architecture wiki](https://gunvanth.duckdns.org/?space=wiki) covers four system blueprints and three accepted architecture decisions. It documents the trade-offs behind rubric-gated RAG, neuro-symbolic Graph-RAG for ERP, sandboxed computer-use agents, and fault-tolerant commerce and real-time sync. The decision records cover deterministic checks, offline fallbacks, and fast-path routing with explicit token and call budgets.
 
 - [Agentic RAG system guide](https://github.com/gunwanth/FuboticsAI/blob/main/AGENTIC_RAG_SYSTEM_GUIDE.md) · [RAG architecture plan](https://github.com/gunwanth/FuboticsAI/blob/main/RAG_ARCHITECTURE_PLAN.md)
 - [Semantic State Network](https://github.com/gunwanth/FuboticsAI/blob/main/SEMANTIC_STATE_NETWORK.md) · [Engineering runbook](https://github.com/gunwanth/FuboticsAI/blob/main/ENGINEERING_UPDATES_RUNBOOK.md)
